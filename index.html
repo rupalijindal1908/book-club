@@ -1,0 +1,297 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>Book Club</title>
+
+    <style>
+        body {
+            background: linear-gradient(135deg, #d6f1ff, #a2d9f7);
+            font-family: Arial, sans-serif;
+            text-align: center;
+            margin: 0;
+        }
+
+        .page {
+            background-color: white;
+            width: 85%;
+            max-width: 900px;
+            margin: 20px auto;
+            padding: 20px;
+            border: 4px solid #1565c0;
+            border-radius: 15px;
+            box-shadow: 0 0 20px #6495b5;
+        }
+
+        h1 {
+            font-family: cursive;
+            color: #1565c0;
+            font-size: 36px;
+            text-shadow: 2px 2px 4px #90caf9;
+            text-decoration: underline;
+            letter-spacing: 3px;
+            margin: 5px 0;
+        }
+
+        .subtitle {
+            color: #1976d2;
+            font-size: 14px;
+            font-weight: bold;
+            margin: 5px;
+        }
+
+        .membership {
+            background: linear-gradient(90deg, #90caf9, #d6f1ff);
+            color: #0d47a1;
+            padding: 7px;
+            margin: 10px auto;
+            border: 2px dashed #1565c0;
+            border-radius: 10px;
+            font-size: 16px;
+            font-weight: bold;
+        }
+
+        .membership h2 {
+            font-size: 27px;
+            margin: 3px;
+            color: #0d47a1;
+        }
+
+        .membership p {
+            margin: 3px;
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-top: 10px;
+        }
+
+        th {
+            background: linear-gradient(90deg, #1565c0, #42a5f5);
+            color: white;
+            padding: 6px;
+            font-size: 13px;
+        }
+
+        td {
+            border: 1px solid #90caf9;
+            padding: 5px;
+            font-size: 11px;
+            font-weight: bold;
+            text-transform: uppercase;
+        }
+
+        tr:nth-child(even) {
+            background-color: #d6edff;
+        }
+
+        tr:nth-child(odd) {
+            background-color: #edf8ff;
+        }
+
+        .more {
+            margin-top: 12px;
+            padding: 7px;
+            background: linear-gradient(90deg, #1565c0, #42a5f5);
+            color: white;
+            border-radius: 10px;
+            font-size: 20px;
+            font-weight: bold;
+            letter-spacing: 3px;
+        }
+
+        .soon {
+            font-size: 25px;
+            color: #d6f1ff;
+        }
+
+        .contact {
+            margin-top: 10px;
+            padding: 7px;
+            background: linear-gradient(90deg, #90caf9, #d6f1ff);
+            border: 2px solid #1565c0;
+            border-radius: 10px;
+            color: #0d47a1;
+            font-size: 15px;
+            font-weight: bold;
+        }
+
+        .contact h2 {
+            font-size: 20px;
+            color: #1565c0;
+            margin: 3px;
+        }
+
+        .contact p {
+            font-size: 17px;
+            letter-spacing: 2px;
+            margin: 4px;
+        }
+
+        footer {
+            margin-top: 10px;
+            color: #1565c0;
+            font-weight: bold;
+            font-size: 12px;
+        }
+
+        @page {
+            size: A4 portrait;
+            margin: 7mm;
+        }
+
+        @media print {
+
+            html,
+            body {
+                width: 100%;
+                margin: 0;
+                padding: 0;
+                background: white;
+            }
+
+            .page {
+                width: 100%;
+                max-width: none;
+                box-sizing: border-box;
+                margin: 0;
+                padding: 10px;
+                border: 3px solid #1565c0;
+                border-radius: 10px;
+                box-shadow: none;
+            }
+
+            * {
+                -webkit-print-color-adjust: exact !important;
+                print-color-adjust: exact !important;
+            }
+
+            table,
+            tr,
+            .membership,
+            .more,
+            .contact {
+                break-inside: avoid;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="page">
+
+        <h1>📚 BOOK CLUB 📚</h1>
+
+        <p class="subtitle">
+            Welcome to Our Amazing Book Collection!
+        </p>
+
+        <div class="membership">
+            🎟️ MEMBERSHIP FEE 🎟️
+            <h2>₹20 / MONTH</h2>
+            <p>One Month Membership</p>
+        </div>
+
+        <table>
+            <tr>
+                <th>Type</th>
+                <th>S. No.</th>
+                <th>Name of Book / Comic</th>
+            </tr>
+
+            <tr>
+                <td>Harry Potter</td>
+                <td>1</td>
+                <td>Philosopher's Stone</td>
+            </tr>
+
+            <tr>
+                <td>Harry Potter</td>
+                <td>2</td>
+                <td>Chamber of Secrets</td>
+            </tr>
+
+            <tr>
+                <td>Harry Potter</td>
+                <td>3</td>
+                <td>Prisoner of Azkaban</td>
+            </tr>
+
+            <tr>
+                <td>Harry Potter</td>
+                <td>4</td>
+                <td>Goblet of Fire</td>
+            </tr>
+
+            <tr>
+                <td>Harry Potter</td>
+                <td>5</td>
+                <td>Order of the Phoenix</td>
+            </tr>
+
+            <tr>
+                <td>Harry Potter</td>
+                <td>6</td>
+                <td>Half-Blood Prince</td>
+            </tr>
+
+            <tr>
+                <td>Harry Potter</td>
+                <td>7</td>
+                <td>Deathly Hallows</td>
+            </tr>
+
+            <tr>
+                <td>Mischeif</td>
+                <td>8</td>
+                <td>George's Marvellous Medicine</td>
+            </tr>
+
+            <tr>
+                <td>Marvel(MS.Marvel)</td>
+                <td>9</td>
+                <td>Stretched Thin (Comic)</td>
+            </tr>
+
+            <tr>
+                <td>POKEMON</td>
+                <td>10</td>
+                <td>POKEMON detective and I Choose You !!2-in-1!!</td>
+            </tr>
+
+            <tr>
+                <td>Goosebumps</td>
+                <td>11</td>
+                <td>#17 Give Yourself Goosebumps (Little Comic Shop of Horrors)</td>
+            </tr>
+
+            <tr>
+                <td>Suzoku</td>
+                <td>12</td>
+                <td>Level 4 Killer !!!</td>
+            </tr>
+
+        </table>
+
+        <div class="more">
+            MORE COMING
+            <div class="soon">SOON!!! 🚀</div>
+        </div>
+
+        <div class="contact">
+            <h2>📞 CONTACT US 📞</h2>
+            <p>9805519950</p>
+            <p>Feel free to contact us!</p>
+        </div>
+
+        <footer>
+            ✨ Read More • Imagine More • Explore More ✨
+        </footer>
+
+    </div>
+
+</body>
+
+</html>
